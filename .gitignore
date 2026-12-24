@@ -9,3 +9,4 @@ dist/
 out/
 .idea/
 .vscode/
+/release/
